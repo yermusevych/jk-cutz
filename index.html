@@ -7,19 +7,21 @@
   <meta name="robots" content="noindex">
   <meta name="description" content="JK CUTZ offers haircuts, styling and beard grooming in Delta, BC. See services and book online.">
   <title>JK CUTZ | Barber in Delta, BC</title>
-  <link rel="icon" href="assets/reference-logo.png">
+  <link rel="icon" href="assets/jk-cutz-logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,800;1,900&family=DM+Sans:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="style.css">
+  <script src="reviews.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="shell masthead">
-    <a class="brand" href="./" aria-label="JK CUTZ home"><img src="assets/reference-logo.png" alt="" width="40" height="40">JK CUTZ</a>
+    <a class="brand" href="./" aria-label="JK CUTZ home"><img src="assets/jk-cutz-logo.png" alt="" width="40" height="40">JK CUTZ</a>
     <nav aria-label="Main navigation">
       <a class="nav-text" href="#services">Services</a>
-      <a class="nav-text" href="https://www.instagram.com/jkcutz.__/">Instagram</a>
+      <a class="nav-text" href="#about">About</a>
+      <a class="nav-text" href="#reviews">Reviews</a>
       <a class="nav-book" href="https://jkcutz.setmore.com/">Book now <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
@@ -28,15 +30,19 @@
       <div class="hero-copy">
         <p class="eyebrow"><span></span> Independent barber &nbsp; / &nbsp; Delta, BC</p>
         <h1 id="headline">STAY<br><em>SHARP.</em></h1>
-        <p class="intro">Clean cuts, sharp lineups and beard work tailored to your look.</p>
+        <p class="intro">Cuts, fades and beard work with Jagraj in Delta, BC. Pick your service and book a time online.</p>
         <div class="actions">
           <a class="button" href="https://jkcutz.setmore.com/">Book your cut <span aria-hidden="true">↗</span></a>
           <a class="text-link" href="#services">Explore services <span aria-hidden="true">↓</span></a>
         </div>
+        <div class="hero-details">
+          <a href="#services"><strong>Haircuts from $50</strong><span>See services and prices</span></a>
+          <a href="#reviews"><strong>5.0 <span class="star" aria-hidden="true">★</span></strong><span>23 reviews on Setmore</span></a>
+        </div>
       </div>
       <div class="hero-art" aria-hidden="true">
         <div class="guide horizontal"></div><div class="guide vertical"></div>
-        <div class="orbit"><div class="medal"><img src="assets/reference-logo.png" alt="" width="108" height="122"></div></div>
+        <div class="orbit"><div class="medal"><img src="assets/jk-cutz-logo.png" alt="" width="1024" height="1024"></div></div>
       </div>
     </section>
     <section id="services" class="shell services" aria-labelledby="service-title">
@@ -44,9 +50,77 @@
         <div><p class="eyebrow"><span></span> Services</p><h2 id="service-title">IN THE CHAIR.</h2></div>
       </div>
       <div class="service-grid">
-        <article><h3>Haircut &amp; Style</h3><p>A fresh cut tailored to how you wear your hair, finished with a style.</p><a href="https://jkcutz.setmore.com/" aria-label="Book Haircut and Style">Book service <span aria-hidden="true">↗</span></a></article>
-        <article><h3>Haircut + Beard</h3><p>A cut and beard trim in one appointment, finished with a clean lineup.</p><a href="https://jkcutz.setmore.com/" aria-label="Book Haircut and Beard">Book service <span aria-hidden="true">↗</span></a></article>
-        <article><h3>Beard</h3><p>Shaping and a lineup to clean up the edges and bring the beard back into shape.</p><a href="https://jkcutz.setmore.com/" aria-label="Book Beard service">Book service <span aria-hidden="true">↗</span></a></article>
+        <article>
+          <p class="service-meta"><strong>$50</strong><span>50 min</span></p>
+          <h3>Haircut &amp; Style</h3>
+          <p>A cut tailored to your style, finished with premium styling products.</p>
+          <a href="https://jkcutz.setmore.com/book?step=additional-products&amp;products=f6a46d6b-13f0-4c2a-a2d0-4e0bf4d6f604&amp;type=service&amp;staff=2f5cbbd6-c9d0-4571-8031-5ef824df32c8&amp;staffSelected=false" aria-label="Book Haircut &amp; Style">Book service <span aria-hidden="true">↗</span></a>
+        </article>
+        <article>
+          <p class="service-meta"><strong>$65</strong><span>1 hr</span></p>
+          <h3>Haircut + Beard &amp; Style</h3>
+          <p>A haircut, beard trim and lineup, finished with premium styling products.</p>
+          <a href="https://jkcutz.setmore.com/book?step=additional-products&amp;products=0f36c0f1-557d-4e63-a072-ab12b9137bf1&amp;type=service&amp;staff=2f5cbbd6-c9d0-4571-8031-5ef824df32c8&amp;staffSelected=false" aria-label="Book Haircut + Beard &amp; Style">Book service <span aria-hidden="true">↗</span></a>
+        </article>
+        <article>
+          <p class="service-meta"><strong>$20</strong><span>20 min</span></p>
+          <h3>Beard</h3>
+          <p>Beard shaping with a lineup and fade to finish.</p>
+          <a href="https://jkcutz.setmore.com/book?step=additional-products&amp;products=63434e83-89cf-42b6-aa56-ecd78837bd1c&amp;type=service&amp;staff=2f5cbbd6-c9d0-4571-8031-5ef824df32c8&amp;staffSelected=false" aria-label="Book Beard">Book service <span aria-hidden="true">↗</span></a>
+        </article>
+        <article>
+          <p class="service-meta"><strong>$5</strong><span>5 min</span></p>
+          <h3>Eyebrows</h3>
+          <p>Eyebrow shaping and cleanup with a trimmer and straight razor.</p>
+          <a href="https://jkcutz.setmore.com/book?step=additional-products&amp;products=f5b9ef1f-21cc-4e05-9a31-64f8cf10ba29&amp;type=service&amp;staff=2f5cbbd6-c9d0-4571-8031-5ef824df32c8&amp;staffSelected=false" aria-label="Book Eyebrows">Book service <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+    <section id="about" class="shell about" aria-labelledby="about-title">
+      <div><p class="eyebrow"><span></span> JK CUTZ · Est. 2024</p><h2 id="about-title">MEET JAGRAJ.</h2></div>
+      <div class="about-body">
+        <p>Jagraj is the barber behind JK CUTZ, an independent barbering business established in 2024. Based in Delta, BC, he offers haircuts, beard trims and lineups, and eyebrow cleanups.</p>
+        <p>His clients point to the same thing in their reviews: he takes time to listen and helps them decide what cut works for them. See more from JK CUTZ on his public channels.</p>
+        <div class="channel-links"><a href="https://www.instagram.com/jkcutz.__/">Instagram ↗</a><a href="https://www.tiktok.com/@jkcutz.__">TikTok ↗</a><a href="https://www.youtube.com/@jkcutz-0">YouTube ↗</a></div>
+      </div>
+    </section>
+    <section id="reviews" class="shell review-section" aria-labelledby="reviews-title">
+      <div class="review-summary">
+        <p class="eyebrow"><span></span> Client reviews</p>
+        <h2 id="reviews-title">FRESH CUTS.<br> REAL WORDS.</h2>
+        <p class="rating"><strong>5.0</strong> <span class="star" aria-hidden="true">★★★★★</span></p>
+        <a class="text-link" href="https://jkcutz.setmore.com/reviews?sortBy=highestRated">Read all 23 reviews on Setmore <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="review-carousel">
+        <div class="review-slides" aria-live="polite">
+            <figure><blockquote>Jagraj took the time to listen to what I wanted, paid attention to detail, and gave me a clean, sharp look.</blockquote><figcaption>Karman Hundal · Setmore</figcaption></figure>
+            <figure><blockquote>Great cut. Takes the extra time to find what works best for you.</blockquote><figcaption>Prince · Setmore</figcaption></figure>
+            <figure><blockquote>JK is a genuine guy, and a gifted barber. My first cut with him today was great.</blockquote><figcaption>Jaskaran Bassi · Setmore</figcaption></figure>
+            <figure><blockquote>Amazing conversations with Jagraj and an even better haircut!</blockquote><figcaption>Gurveer Maghera · Setmore</figcaption></figure>
+            <figure><blockquote>He definitely knows his stuff when it comes to cutting hair.</blockquote><figcaption>Emaan Sidhu · Setmore</figcaption></figure>
+            <figure><blockquote>From the conversation to the haircut, it was a 10/10 ✅</blockquote><figcaption>Arsh Sandhu · Setmore</figcaption></figure>
+            <figure><blockquote>He always hooks me up and does me nice. 10/10 would recommend</blockquote><figcaption>Ghani Asif · Setmore</figcaption></figure>
+            <figure><blockquote>My mom was impress the cut and she wanted to give it a try, now shes a regular</blockquote><figcaption>Adrian Chen · Setmore</figcaption></figure>
+            <figure><blockquote>Best haircut I’ve ever had 10/10 would recommend</blockquote><figcaption>Bhavdeep bassi · Setmore</figcaption></figure>
+            <figure><blockquote>JK’s a really good barber, and a nice guy.</blockquote><figcaption>Aikam Brar · Setmore</figcaption></figure>
+            <figure><blockquote>Great work</blockquote><figcaption>Manjot Sidhu · Setmore</figcaption></figure>
+            <figure><blockquote>I got a high taper and a mid taper from the back he does it so smooth and nice.</blockquote><figcaption>Ansh · Setmore</figcaption></figure>
+            <figure><blockquote>Really good experience.</blockquote><figcaption>Hamza Hassan · Setmore</figcaption></figure>
+            <figure><blockquote>Best haircut got in a while listened to what I wanted and Great detail chill vibe Recommend</blockquote><figcaption>Jaiveer · Setmore</figcaption></figure>
+            <figure><blockquote>Great experience. Wasn&#x27;t sure what I wanted but he explained what the best cut for me would be.</blockquote><figcaption>Mantoj Bal · Setmore</figcaption></figure>
+            <figure><blockquote>my boy don’t miss</blockquote><figcaption>Adrian Chen · Setmore</figcaption></figure>
+            <figure><blockquote>You won’t regret your experience with this champion.</blockquote><figcaption>Parm · Setmore</figcaption></figure>
+            <figure><blockquote>great cut bro blessing people out here</blockquote><figcaption>Guntaj · Setmore</figcaption></figure>
+            <figure><blockquote>🔥 🔥 🔥🔥🔥🔥🔥🔥🔥🔥</blockquote><figcaption>Anish · Setmore</figcaption></figure>
+            <figure><blockquote>Hella tuff guy</blockquote><figcaption>Sukhjinder Brar · Setmore</figcaption></figure>
+            <figure><blockquote>Very good cuts</blockquote><figcaption>Sp · Setmore</figcaption></figure>
+            <figure><blockquote>Tuff</blockquote><figcaption>Karanvir Dhillon · Setmore</figcaption></figure>
+        </div>
+        <div class="review-controls" hidden>
+          <span class="review-count"></span>
+          <button type="button" aria-label="Previous review">←</button>
+          <button type="button" aria-label="Next review">→</button>
+        </div>
       </div>
     </section>
     <section class="shell closing" aria-labelledby="closing-title">
@@ -55,6 +129,9 @@
       <a class="button" href="https://jkcutz.setmore.com/">See availability <span aria-hidden="true">↗</span></a>
     </section>
   </main>
-  <footer class="shell footer"><a class="brand" href="./">JK CUTZ</a><span>Delta, BC</span><a href="https://www.instagram.com/jkcutz.__/">Instagram <span aria-hidden="true">↗</span></a></footer>
+  <footer class="shell footer">
+    <a class="brand" href="./">JK CUTZ</a>
+    <div class="footer-contact"><span>Delta, BC</span><a href="tel:+17789631308">(778) 963-1308</a><a href="mailto:cutzbyjk@gmail.com">cutzbyjk@gmail.com</a></div>
+  </footer>
 </body>
 </html>
